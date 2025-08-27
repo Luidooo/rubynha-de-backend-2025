@@ -1,0 +1,10 @@
+{
+    "name": "Luis - Ruby Edition",
+    "social": ["https://github.com/luidooo"],
+    "source-code-repo": "https://github.com/luid/rubynha-de-backend-2025",
+    "langs": ["ruby"],
+    "storages": ["redis"],
+    "messaging": [],
+    "load-balancers": ["nginx"],
+    "other-technologies": ["rack", "async-queue", "health-checker"]
+}
